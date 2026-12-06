@@ -44,7 +44,3 @@ for ax, kernel in zip(axes, kernels):
 plt.tight_layout()
 plt.show()
 
-# When to use each kernel:
-# Linear: When data can be separated approximately by a straight line.
-# Polynomial: When curved, polynomial-shaped feature relationships are expected.
-# RBF: For complex non-linear patterns when the boundary shape is unknown.
