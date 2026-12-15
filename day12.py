@@ -1,6 +1,3 @@
-
-# 11. Train model using different optimizers
-
 def train_model(optimizer="sgd"):
 
     print("\nTraining using:", optimizer.upper())
